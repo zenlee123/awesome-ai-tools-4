@@ -162,6 +162,7 @@ Text-to-video, image-to-video, and AI video editing tools.
 | [Luma Dream Machine](https://lumalabs.ai) | Fast video generation with strong motion | 💰 🌐 |
 | [Hailuo MiniMax](https://hailuoai.video) | High-quality video generation | 💰 🌐 |
 | [CapCut](https://capcut.com) | AI-powered video editing for social content | 💰 🌐 🖥️ |
+| [HeyVid](https://heyvid.ai) | All-in-one AI video and image generation workspace | 💰 🌐 |
 
 ### Open Source / Self-Hosted
 
